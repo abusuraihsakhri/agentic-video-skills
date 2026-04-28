@@ -1,0 +1,39 @@
+{
+  "name": "agentic-video-skills",
+  "version": "1.0.0",
+  "description": "Secure, programmatic control of Motion Canvas via an HTTP agent and CLI wrapper.",
+  "main": "motion-canvas-agent/assets/agent-plugin.ts",
+  "types": "motion-canvas-agent/assets/agent-plugin.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node -e \"console.log('No automated tests defined yet.')\""
+  },
+  "keywords": ["motion-canvas", "video", "agent", "cli", "secure"],
+  "author": "AGENTIC VIDEO SKILLS",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/agentic-video-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/agentic-video-skills/issues"
+  },
+  "homepage": "https://github.com/your-org/agentic-video-skills#readme",
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "commander": "^11.0.0",
+    "node-fetch": "^3.3.2",
+    "vite": "^5.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  },
+  "exports": {
+    ".": {
+      "import": "motion-canvas-agent/assets/agent-plugin.ts",
+      "require": "motion-canvas-agent/assets/agent-plugin.ts"
+    }
+  }
+}
